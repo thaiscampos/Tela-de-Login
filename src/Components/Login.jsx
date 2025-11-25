@@ -17,27 +17,39 @@ const Login = () => {
   return (
     <div className="container">
       <form onSubmit={handleSubmit}>
-        <h1>Acesse o Sistema</h1>
+        <h1>Acesse o sistema</h1>
         <div className="input-field">
-          <FaUser className="Icon" />
-          <input  type="email" placeholder="Digite o email"
-          onChange={(e)=> setUsername(e.target.value)} />
+          <input
+            type="text"
+            placeholder="E-mail"
+            required
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+          />
+          <FaUser className="icon" />
         </div>
         <div className="input-field">
-          <FaLock className="Icon" />
-          <input  type="password" placeholder="Digite a senha" onChange={(e)=>setPassword(e.target.value)} />
+          <input
+            type="password"
+            placeholder="Senha"
+            required
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+          <FaLock className="icon" />
         </div>
+
         <div className="recall-forget">
-          <label htmlFor="">
+          <label>
             <input type="checkbox" />
-            Lembrer de mim?
-            <a href="#">Esqueceu a senha?</a>
+            Lembre de mim
           </label>
+          <a href="#">Esqueceu sua senha?</a>
         </div>
-        <button>Entrar</button>
+        <button type="submit">Login</button>
         <div className="signup-link">
           <p>
-            Não tem uma conta? <a href="#">Registrar</a>
+            Não tem uma conta? <a href="#">Registar</a>{" "}
           </p>
         </div>
       </form>
