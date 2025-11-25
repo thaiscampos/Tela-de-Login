@@ -9,7 +9,6 @@ function App() {
 
   return (
     <div className="App">
-      <p>Pagina de Login</p>
       <Login/>
     </div>
   )
